@@ -1,4 +1,4 @@
-# 🐱 Fur & Learn — v2.0
+# 🐱 Fur & Learn: v2.0
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Responsive-Yes-blue?style=flat-square" alt="Responsive" />
 </p>
 
-> **The luxury destination for cat lovers.** Interactive breed guides, expert care tips, a 5-question breed finder quiz, photo gallery, cat age calculator, and breed comparison tool — all wrapped in a stunning 3D glassmorphism interface.
+> **A multi-page website about cats.** Interactive breed guides, expert care tips, a 5-question breed finder quiz, photo gallery, cat age calculator, and breed comparison tool: all in a 3D glassmorphism interface.
 
 ---
 
@@ -21,15 +21,15 @@
 This is a complete ground-up redesign and feature expansion from v1.0.
 
 ### 🎨 Design System
-- **Luxury Dark Theme** — Navy × Warm Gold × Teal colour palette with full **light/dark mode toggle** (persisted in `localStorage`)
-- **Glassmorphism UI** — `backdrop-filter` glass cards used throughout
-- **3D Hero Card** — CSS `perspective` + `rotateY/X` floating breed card that rotates automatically every 3.5 seconds
-- **3D Breed Flip Cards** — All 13 breed cards flip on click to reveal detailed stats with animated trait bars
-- **Floating Particles** — Dynamic JavaScript-generated ambient particle system
-- **Scroll Reveal** — `IntersectionObserver`-powered staggered reveal animations
-- **Animated Counters** — Numbers count up when scrolled into view
-- **Custom Scrollbar** — Styled to match the gold design palette
-- **Responsive** — Fully tested from 320px to 1600px viewports
+- **Luxury Dark Theme**: Navy × Warm Gold × Teal colour palette with full **light/dark mode toggle** (persisted in `localStorage`)
+- **Glassmorphism UI**: `backdrop-filter` glass cards used throughout
+- **3D Hero Card**: CSS `perspective` + `rotateY/X` floating breed card that rotates automatically every 3.5 seconds
+- **3D Breed Flip Cards**: All 13 breed cards flip on click to reveal detailed stats with animated trait bars
+- **Floating Particles**: Dynamic JavaScript-generated ambient particle system
+- **Scroll Reveal**: `IntersectionObserver`-powered staggered reveal animations
+- **Animated Counters**: Numbers count up when scrolled into view
+- **Custom Scrollbar**: Styled to match the gold design palette
+- **Responsive**: Fully tested from 320px to 1600px viewports
 
 ### 🛠️ New Features
 
@@ -94,13 +94,13 @@ open Catphotoapp.html
 
 Or just double-click `Catphotoapp.html` in your file manager.
 
-> ⚠️ **Note:** The gallery page loads images from Wikimedia Commons — an internet connection is required for those photos to display. All breed images are local files and work offline.
+> ⚠️ **Note:** The gallery page loads images from Wikimedia Commons, an internet connection is required for those photos to display. All breed images are local files and work offline.
 
 ---
 
 ## 🧩 Pages at a Glance
 
-### `Catphotoapp.html` — Home
+### `Catphotoapp.html`: Home
 - 3D floating breed card hero with auto-rotating breed highlights
 - Stats section with animated counters
 - Feature cards grid (6 features)
@@ -111,34 +111,34 @@ Or just double-click `Catphotoapp.html` in your file manager.
 - Animated FAQ accordion
 - Newsletter signup
 
-### `breeds.html` — Breeds
+### `breeds.html`: Breeds
 - Live search input
 - 7 filter buttons (All, High Energy, Calm, Family-Friendly, Quiet, Low Grooming, Indoor)
-- 13 interactive 3D flip cards — front shows image + badges; back shows trait bars + stats
-- Breed Comparison Tool — two dropdowns, dynamic table with images
+- 13 interactive 3D flip cards: front shows image + badges; back shows trait bars + stats
+- Breed Comparison Tool: two dropdowns, dynamic table with images
 
-### `care-tips.html` — Care Tips
+### `care-tips.html`: Care Tips
 - 5 tabs: Nutrition, Grooming, Health, Environment, Behaviour
 - 4 tip cards per tab (20 tip cards total)
 - Interactive age calculator with live slider
 
-### `gallery.html` — Gallery
+### `gallery.html`: Gallery
 - 7 filter buttons by category
 - 16 masonry photos
 - Click-to-open lightbox with keyboard arrow navigation (←/→ to navigate, Esc to close)
 
-### `quiz.html` — Breed Finder Quiz
+### `quiz.html`: Breed Finder Quiz
 - Progress bar across 5 steps
 - 4-option selection per question with icons
 - Personalised result card with breed image, name, description, and trait badges
 
-### `about.html` — About
+### `about.html`: About
 - Split layout with layered rotating breed images
 - Values grid (6 cards)
 - Team section (4 members)
 - Animated stats
 
-### `contact.html` — Contact
+### `contact.html`: Contact
 - Two-column layout: info panel + form
 - Form success state (no page reload)
 - Embedded mini FAQ accordion
@@ -166,8 +166,8 @@ Or just double-click `Catphotoapp.html` in your file manager.
 
 ## 📄 License
 
-MIT License — see `LICENSE` for full terms.
+MIT License: see `LICENSE` for full terms.
 
 ---
 
-*© 2026 Fur & Learn — Learning about cats, one paw at a time 🐱*
+*© 2026 Fur & Learn: Learning about cats, one paw at a time 🐱*
