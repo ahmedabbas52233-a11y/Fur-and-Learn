@@ -21,7 +21,7 @@
 This is a complete ground-up redesign and feature expansion from v1.0.
 
 ### 🎨 Design System
-- **Luxury Dark Theme**: Navy × Warm Gold × Teal colour palette with full **light/dark mode toggle** (persisted in `localStorage`)
+- **Dark theme**: Navy × Warm Gold × Teal colour palette with full **light/dark mode toggle** (persisted in `localStorage`)
 - **Glassmorphism UI**: `backdrop-filter` glass cards used throughout
 - **3D Hero Card**: CSS `perspective` + `rotateY/X` floating breed card that rotates automatically every 3.5 seconds
 - **3D Breed Flip Cards**: All 13 breed cards flip on click to reveal detailed stats with animated trait bars
@@ -161,6 +161,16 @@ Or just double-click `Catphotoapp.html` in your file manager.
 ## 🏷️ Tags
 
 `cats` `cat-breeds` `pet-care` `feline` `cat-quiz` `breed-guide` `glassmorphism` `3d-css` `dark-mode` `responsive-design` `vanilla-js` `html-css-js` `cat-care` `persian` `maine-coon` `bengal` `siamese` `interactive` `frontend`
+
+## Contributing
+
+Issues and pull requests are welcome. To get started:
+
+1. Fork the repo and create a branch from `main`.
+2. Open the pages in a browser and check your change on desktop and mobile widths.
+3. Open a pull request that explains what you changed and why.
+
+Not sure where to start? Open an issue describing what you would like to work on and I will help you scope it.
 
 ---
 
