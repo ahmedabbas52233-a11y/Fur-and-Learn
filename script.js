@@ -1,5 +1,5 @@
 /* ============================================================
-   FUR & LEARN — Script v2.0
+   FUR & LEARN: Script v2.0
    ============================================================ */
 
 // Mark HTML as JS-ready immediately so .reveal opacity kicks in
@@ -267,13 +267,13 @@ function initAgeCalc() {
   };
 
   const stage = v => {
-    if (v <= 0.5) return 'Newborn — tiny and helpless 🍼';
-    if (v <= 1)   return 'Kitten — full of chaos and joy 🐾';
-    if (v <= 3)   return 'Junior — teenager energy 🎮';
-    if (v <= 6)   return 'Young Adult — at peak health 💪';
-    if (v <= 10)  return 'Mature Adult — wise and calm 🧘';
-    if (v <= 15)  return 'Senior — deserves all the cozy naps 🛋️';
-    return 'Super Senior — a legend! 👑';
+    if (v <= 0.5) return 'Newborn: tiny and helpless 🍼';
+    if (v <= 1)   return 'Kitten: full of chaos and joy 🐾';
+    if (v <= 3)   return 'Junior: teenager energy 🎮';
+    if (v <= 6)   return 'Young Adult: at peak health 💪';
+    if (v <= 10)  return 'Mature Adult: wise and calm 🧘';
+    if (v <= 15)  return 'Senior: deserves all the cozy naps 🛋️';
+    return 'Super Senior: a legend! 👑';
   };
 
   const update = () => {
@@ -352,7 +352,7 @@ const questions = [
       { icon:'🛋️', text:'Very relaxed, I love downtime', tag:'calm' },
       { icon:'🚶', text:'Moderately active most days',   tag:'moderate' },
       { icon:'🏃', text:'Always on the move!',           tag:'active' },
-      { icon:'🧘', text:'Balanced — mix of both',        tag:'moderate' },
+      { icon:'🧘', text:'Balanced: mix of both',        tag:'moderate' },
     ]
   },
   {
@@ -360,14 +360,14 @@ const questions = [
     sub: 'Cats vary greatly in social needs',
     opts: [
       { icon:'⏱️',  text:'Under 1 hour',       tag:'independent' },
-      { icon:'🕑',  text:'1–3 hours',           tag:'moderate' },
-      { icon:'🕓',  text:'3–5 hours',           tag:'social' },
+      { icon:'🕑',  text:'1-3 hours',           tag:'moderate' },
+      { icon:'🕓',  text:'3-5 hours',           tag:'social' },
       { icon:'🌅',  text:'Most of the day',     tag:'social' },
     ]
   },
   {
     q: 'How do you feel about cat hair & grooming?',
-    sub: 'Be honest — it matters for happiness!',
+    sub: 'Be honest, it matters for happiness!',
     opts: [
       { icon:'✂️',  text:'Love grooming sessions',   tag:'high-groom' },
       { icon:'🧹',  text:'Some grooming is fine',    tag:'moderate' },
@@ -398,17 +398,17 @@ const questions = [
 ];
 
 const quizResults = {
-  calm:        { name:'Persian',           img:'Breeds/Persian.jpg',    desc:'The Persian is the ultimate lap cat — serene, gentle, and perfectly content with a quiet life full of soft cushions and attentive grooming sessions.', traits:['Calm','Gentle','Low Energy','Indoor','Needs Grooming'] },
+  calm:        { name:'Persian',           img:'Breeds/Persian.jpg',    desc:'The Persian is the ultimate lap cat: serene, gentle, and perfectly content with a quiet life full of soft cushions and attentive grooming sessions.', traits:['Calm','Gentle','Low Energy','Indoor','Needs Grooming'] },
   moderate:    { name:'Scottish Fold',     img:'Breeds/Scottish.jpeg',  desc:'Sweet, adaptable, and wonderfully balanced. The Scottish Fold fits seamlessly into most households with its calm demeanour and quiet charm.', traits:['Adaptable','Gentle','Moderate Energy','Family-Friendly'] },
   active:      { name:'Bengal',            img:'Breeds/Bengal.jpeg',    desc:'The Bengal thrives with active owners who can match its boundless energy, love of climbing, and need for mental stimulation.', traits:['High Energy','Athletic','Playful','Curious','Bold'] },
   independent: { name:'Russian Blue',      img:'Breeds/Russian.jpg',    desc:'Elegant and reserved, the Russian Blue is ideal for those who work long hours. It forms deep bonds but values its personal space.', traits:['Independent','Loyal','Quiet','Low-Shed','Low Maintenance'] },
   social:      { name:'Maine Coon',        img:'Breeds/Maine.jpg',      desc:'Gentle giants with dog-like loyalty. Maine Coons adore company, get along famously with children and pets, and even enjoy a game of fetch.', traits:['Social','Gentle','Family-Friendly','Playful','Vocal'] },
-  'high-groom':{ name:'Ragdoll',           img:'Breeds/Ragdoll.webp',   desc:'The Ragdoll goes limp with happiness when held. Silky, gorgeous, and placid — it rewards every grooming session with purring affection.', traits:['Docile','Cuddly','Silky Coat','Indoor','Affectionate'] },
+  'high-groom':{ name:'Ragdoll',           img:'Breeds/Ragdoll.webp',   desc:'The Ragdoll goes limp with happiness when held. Silky, gorgeous, and placid: it rewards every grooming session with purring affection.', traits:['Docile','Cuddly','Silky Coat','Indoor','Affectionate'] },
   'low-groom': { name:'Abyssinian',        img:'Breeds/ABYSSINIAN.webp', desc:'Short-coated, self-sufficient, and endlessly entertaining. The Abyssinian is a curious explorer that keeps itself immaculate with minimal help.', traits:['Energetic','Low-Shedding','Curious','Intelligent','Playful'] },
   hypoallergenic:{ name:'Siberian',        img:'Breeds/Russian.jpg',    desc:'While no cat is fully hypoallergenic, Siberians produce lower Fel d 1 protein. Closest breed in our collection: Russian Blue is also a lower-allergen option.', traits:['Lower Allergens','Gentle','Playful','Semi-Long Coat'] },
   family:      { name:'Burmese',           img:'Breeds/Burmese.jpeg',   desc:'Outgoing and people-obsessed, Burmese cats shadow their families everywhere. Excellent with children thanks to their patient, playful temperament.', traits:['Sociable','Affectionate','Playful','Vocal','People-Oriented'] },
   quiet:       { name:'British Shorthair', img:'Breeds/British.jpeg',   desc:'Dignified, calm, and perfectly content with a settled single-person household. The British Shorthair offers quiet companionship without demanding attention.', traits:['Independent','Calm','Low Maintenance','Quiet','Easy-Going'] },
-  default:     { name:'Siamese',           img:'Breeds/Siamese.jpeg',   desc:'The Siamese is endlessly fascinating — chatty, dramatic, and deeply bonded to their chosen person. Perfect for someone who wants a genuine conversation partner.', traits:['Vocal','Intelligent','Affectionate','Social','Striking'] },
+  default:     { name:'Siamese',           img:'Breeds/Siamese.jpeg',   desc:'The Siamese is endlessly fascinating: chatty, dramatic, and deeply bonded to their chosen person. Perfect for someone who wants a genuine conversation partner.', traits:['Vocal','Intelligent','Affectionate','Social','Striking'] },
 };
 
 let quizAnswers = [];
